@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-64loJWVUAx9Fv00QqjtqA3/itNAsILgt4zeROSgCsk0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src https://maps.google.com https://www.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211c19">
+<meta name="description" content="Café de especialidad y brunch en Luna & Latte, Calle Torrecilla del Puerto 5, Ciudad Lineal, Madrid.">
+<link rel="icon" type="image/svg+xml" href="logo_Luna_Latte.svg">
+<title>Luna & Latte — Café de especialidad · Madrid</title>
+<link rel="preload" href="fonts/dancing-script-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');setTimeout(function(){d.classList.add('is-ready')},6000)})(document.documentElement)</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M15.5 3.5A8.5 8.5 0 1 0 20.5 15 7 7 0 0 1 15.5 3.5z"/></symbol>
+<symbol id="i-bean-lg" viewBox="0 0 100 140"><ellipse cx="50" cy="70" rx="40" ry="62"/><path d="M50 9c-16 22 16 40 0 61s16 39 0 61"/></symbol>
+</svg>
+
+<div class="loader" id="loader" aria-hidden="true">
+<div class="loader-inner">
+<img class="loader-logo" src="logo_Luna_Latte.svg" alt="Luna & Latte">
+<span class="loader-word">LUNA <i>&</i> LATTE</span>
+</div>
+</div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+<a class="brand" href="#inicio" aria-label="Luna & Latte, inicio"><img class="brand-mark" src="logo_Luna_Latte.svg" alt=""><span>LUNA <i>&</i> LATTE</span></a>
+<nav class="topnav" aria-label="Navegación principal"><a href="#carta">La carta</a><a href="#lugar">El lugar</a><a href="#visitanos">Encuéntranos</a></nav>
+<a class="nav-cta" href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+</header>
+
+<div class="menu-overlay" id="menu">
+<nav aria-label="Menú móvil"><a href="#carta"><span>La carta</span></a><a href="#lugar"><span>El lugar</span></a><a href="#visitanos"><span>Encuéntranos</span></a></nav>
+<div class="menu-overlay-foot"><a href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Cómo llegar</a><a href="tel:+34604800845">+34 604 800 845</a><a class="follow" href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer"><span class="badge sm"><svg class="ico"><use href="#i-insta"/></svg></span>@luna_y_latte</a></div>
+</div>
+
+<main id="contenido">
+
+<section class="hero" id="inicio">
+<div class="hero-copy">
+<p class="hero-place" data-hero style="--i:0">Ciudad Lineal · Madrid</p>
+<h1><span class="line"><span data-line style="--l:0">Una mesa</span></span><span class="line"><span data-line style="--l:1">para la <em>mañana.</em></span></span></h1>
+<p class="intro" data-hero style="--i:2">Café de especialidad y brunch servido sin prisa, en Arturo Soria.</p>
+<div class="hero-actions" data-hero style="--i:3"><a class="button light" href="#carta">Descubrir la carta</a><a class="quiet-link" href="tel:+34604800845">Llámanos</a></div>
+<div class="hero-proof" data-hero style="--i:4"><span aria-label="Valoración de 4,9 sobre 5">★★★★★</span><p><strong>4,9 en Google</strong><br><a href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Lee las opiniones</a></p></div>
+</div>
+<figure class="hero-photo" data-open>
+<img src="images/hero-interior.jpg" alt="Interior luminoso de Luna & Latte, con mesas y luz natural" fetchpriority="high" data-parallax="0.12">
+<span class="hero-seal" aria-hidden="true">
+<svg viewBox="0 0 120 120"><defs><path id="sealPath" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#sealPath" textLength="283" lengthAdjust="spacing">CAFÉ DE ESPECIALIDAD · BRUNCH · LUNA &amp; LATTE ·</textPath></text></svg>
+<img src="logo_Luna_Latte.svg" alt="">
+</span>
+<figcaption><span>Arturo Soria, Madrid</span><span>Terraza de Luna & Latte</span></figcaption>
+</figure>
+<a class="scroll-hint" href="#carta" aria-label="Bajar a la carta"><span>Desliza</span><i></i></a>
+</section>
+
+<div class="ticker" aria-label="Café de especialidad · Brunch · Bollería"><div class="ticker-track" aria-hidden="true"><div class="ticker-group"><span>Café de especialidad</span><i>·</i><span>Brunch sin prisa</span><i>·</i><span>Algo recién hecho</span><i>·</i><span>Café de especialidad</span></div></div></div>
+
+<section class="statement section" aria-label="Luna & Latte">
+<svg class="bean-deco bean-a" aria-hidden="true"><use href="#i-bean-lg"/></svg>
+<p class="statement-text" data-words>En el barrio de Arturo Soria, Luna & Latte reúne café de especialidad, bollería y brunch en un espacio luminoso con terraza.</p>
+</section>
+
+<section class="menu-section section theme-paper" id="carta">
+<div class="section-head"><div><h2 class="reveal-lines"><span class="ln"><span>La mañana</span></span><span class="ln"><span>se sirve <em>despacio.</em></span></span></h2></div><p data-reveal>Del primer café a una tostada caliente. Una carta amplia para desayunar, compartir y alargar el brunch.</p></div>
+<div class="menu-stage">
+<figure class="menu-image shutter"><img src="images/diseno-cafe.jpg" alt="Café latte de Luna & Latte servido en una taza de cerámica" loading="lazy"><figcaption>Café de especialidad · Desde 3,20 €</figcaption></figure>
+<div class="menu-content" data-stagger><h3 data-reveal>Desayuno y brunch</h3>
+<div class="dish" data-reveal><div><h4>Tosta con tomate y aceite</h4><p>Pan de masa madre, tomate y aceite de oliva</p></div><b>3,50 €</b></div>
+<div class="dish" data-reveal><div><h4>Tosta de tomate y aguacate</h4><p>Pan tostado, tomate fresco y aguacate</p></div><b>5,50 €</b></div>
+<div class="dish" data-reveal><div><h4>Huevos benedict</h4><p>Una de las opciones saladas de brunch</p></div><b>Consultar</b></div>
+<div class="dish" data-reveal><div><h4>Bowl de granola</h4><p>Yogur, granola, plátano y fresas</p></div><b>7,90 €</b></div>
+<div class="dish" data-reveal><div><h4>Croissant</h4><p>Bollería recién horneada</p></div><b>2,90 €</b></div>
+<a class="text-link" data-reveal href="https://www.qrcarta.com/restaurant/madrid/luna-latte/10379/?id_carta=23398&type=carta" target="_blank" rel="noopener noreferrer">Ver carta pública completa</a>
+<p class="fineprint" data-reveal>Precios orientativos de fuentes públicas; la carta puede variar. Consulta ingredientes y alérgenos con el equipo.</p>
+</div>
+</div>
+<div class="menu-foot" data-reveal><span>01</span><p>También encontrarás cafés, tés, cookies, muffins, bowls, tostadas dulces, sándwiches, zumos y limonada de jengibre.</p><a class="follow" href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer"><span class="badge sm"><svg class="ico"><use href="#i-insta"/></svg></span>@luna_y_latte</a></div>
+</section>
+
+<section class="hscroll" id="lugar" aria-label="El lugar y el brunch">
+<div class="hsticky">
+<div class="htrack">
+<div class="hpanel hp-title"><h2 class="reveal-lines"><span class="ln"><span>Entra por</span></span><span class="ln"><span>el café.</span></span><span class="ln"><span><em>Quédate.</em></span></span></h2><p data-reveal>Un café cuidado, una mesa luminosa y un ratito para ti.</p></div>
+<figure class="hpanel hp-photo"><img src="images/instagram-cafe-rollo.jpg" alt="Café con arte latte y un bollo glaseado en una mesa de Luna & Latte" loading="lazy" data-parallax="0.07" data-axis="x"><figcaption>Instagram · @luna_y_latte</figcaption></figure>
+<div class="hpanel hp-note"><div class="amenities"><span>Terraza</span><span>Brunch</span><span>Para llevar</span></div><a class="follow follow-lg" href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer"><span class="badge sm"><svg class="ico"><use href="#i-insta"/></svg></span>@luna_y_latte</a></div>
+<div class="hpanel hp-title hp-title-2"><h2 class="reveal-lines"><span class="ln"><span>Para cada</span></span><span class="ln"><span><em>antojo.</em></span></span></h2><p data-reveal>Un café bien hecho, algo recién horneado y una mesa que invita a quedarse.</p></div>
+<figure class="hpanel hp-photo hp-tall"><img src="images/brunch-window.jpg" alt="Brunch servido en la terraza de Luna & Latte, con la mesa y los platos en primer plano" loading="lazy" data-parallax="0.07" data-axis="x"><figcaption>Brunch en terraza</figcaption></figure>
+<figure class="hpanel hp-photo hp-tall"><img src="images/instagram-lattes.jpg" alt="Dos cafés con leche con arte latte en tazas con el nombre Luna & Latte sobre una mesa de madera" loading="lazy" data-parallax="0.07" data-axis="x"><figcaption>Instagram · @luna_y_latte</figcaption></figure>
+<figure class="hpanel hp-photo hp-tall"><img src="images/instagram-bowl.jpg" alt="Dos bowls con fruta, plátano, fresas, arándanos y granola sobre una mesa de madera" loading="lazy" data-parallax="0.07" data-axis="x"><figcaption>Instagram · @luna_y_latte</figcaption></figure>
+</div>
+<div class="hprogress" aria-hidden="true"><span></span></div>
+</div>
+</section>
+
+<section class="reviews" id="opiniones" aria-label="Lo que cuentan de Luna & Latte">
+<svg class="bean-deco bean-b" aria-hidden="true"><use href="#i-bean-lg"/></svg>
+<header class="sec-head" data-reveal>
+<p class="script">Una pausa que deja huella</p>
+<h2>Lo cuentan <em>ellos.</em></h2>
+<span class="divider" aria-hidden="true"><svg class="ico"><use href="#i-moon"/></svg></span>
+</header>
+<div class="review-grid" data-stagger>
+<article class="review" data-reveal><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>Cada vez me gusta más esta cafetería, es ideal para relajarse y disfrutar. El café es delicioso, el último día pedimos un flat white y nos lo prepararon con un café de Kenia buenísimo. Repostería de calidad, la cookie de plátano y toffee está riquísima.</blockquote><p class="who">Raquel Navarro <small>Local Guide · Hace un mes</small></p><a href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Ver reseña en Google Maps</a></article>
+<article class="review" data-reveal><span class="stars" aria-label="5 estrellas">★★★★★</span><blockquote>Maravilloso desayuno! Tanto los cafés como la comida que pedimos estaban buenísimos (recomiendo mucho el bowl, me encantó!). Desayunamos muy tranquilos, el sitio es cómodo y sin mucho ruido. Los camareros fueron muy amables y rápidos. Sin duda volveremos!</blockquote><p class="who">Celia Mtz <small>Local Guide · Hace 6 meses</small></p><a href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Ver reseña en Google Maps</a></article>
+<article class="review" data-reveal><span class="stars quote" aria-hidden="true">“</span><blockquote>El local es muy luminoso y también cuenta con terraza.</blockquote><p class="who">AliOli’s Foodie <small>Reseña independiente</small></p><a href="https://aliolistrips.es/luna-latte/" target="_blank" rel="noopener noreferrer">Leer reseña completa</a></article>
+</div>
+</section>
+
+<section class="visit-section section" id="visitanos">
+<div class="visit-head"><div><h2 class="reveal-lines"><span class="ln"><span>Te esperamos</span></span><span class="ln"><span><em>por aquí.</em></span></span></h2></div></div>
+<div class="visit-layout">
+<div class="map-card" data-reveal>
+<div class="map-preview" id="mapPreview">
+<div class="map-art" aria-hidden="true"><svg viewBox="0 0 900 480" preserveAspectRatio="xMidYMid slice"><rect width="900" height="480" fill="#d9ded1"/><path d="M-20 74 950 295M-10 345 910 120M105-30l138 560M498-40 355 520M760-30 640 510" fill="none" stroke="#f3f0e6" stroke-width="31"/><path d="M105-30l138 560M498-40 355 520M760-30 640 510" fill="none" stroke="#c5cbb8" stroke-width="2"/><path d="M-10 345 910 120" fill="none" stroke="#b9c4ae" stroke-width="14"/><g fill="#84917f" font-family="sans-serif" font-size="14" letter-spacing="2"><text x="88" y="80">ARTURO SORIA</text><text x="620" y="405">CIUDAD LINEAL</text><text x="575" y="90">MADRID</text></g><circle cx="492" cy="245" r="35" fill="#9a7352" opacity=".2"/><path d="M492 212c-17 0-30 13-30 30 0 23 30 51 30 51s30-28 30-51c0-17-13-30-30-30z" fill="#9a7352"/><circle cx="492" cy="242" r="8" fill="#f6f3eb"/></svg></div>
+<div class="map-consent" id="mapConsent"><p>El mapa interactivo conecta con Google Maps al aceptar. Google recibe tu IP y datos técnicos del navegador.</p><button class="button light" id="loadMap" type="button">Aceptar y mostrar mapa</button><button class="map-decline" id="declineMap" type="button">Ahora no</button></div>
+</div>
+<a class="map-link" href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+</div>
+<div class="visit-details" data-stagger>
+<ul class="contact" data-reveal>
+<li><span class="badge"><svg class="ico"><use href="#i-pin"/></svg></span><p><strong>Luna &amp; Latte</strong><br>Calle Torrecilla del Puerto, 5<br>28043 Madrid · Ciudad Lineal</p></li>
+<li><span class="badge"><svg class="ico"><use href="#i-phone"/></svg></span><p><a href="tel:+34604800845">+34 604 800 845</a></p></li>
+<li><span class="badge"><svg class="ico"><use href="#i-bag"/></svg></span><p>Terraza · Para llevar</p></li>
+</ul>
+<div class="hours hours-card" data-reveal><h3><svg class="ico"><use href="#i-clock"/></svg> Horario</h3><dl><div data-day="1"><dt>Lunes</dt><dd>8:30–15:00</dd></div><div data-day="2"><dt>Martes</dt><dd>8:30–16:00</dd></div><div data-day="3"><dt>Miércoles</dt><dd>8:30–16:00</dd></div><div data-day="4"><dt>Jueves</dt><dd>8:30–16:00</dd></div><div data-day="5"><dt>Viernes</dt><dd>8:30–19:00</dd></div><div data-day="6"><dt>Sábado</dt><dd>9:00–16:00</dd></div><div data-day="0"><dt>Domingo</dt><dd>9:00–16:00</dd></div></dl><p class="fineprint">Horario facilitado por Luna &amp; Latte.</p></div>
+<div class="visit-actions" data-reveal><a class="button light" href="tel:+34604800845">Llamar al café</a><a class="follow" href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer"><span class="badge sm"><svg class="ico"><use href="#i-insta"/></svg></span>@luna_y_latte</a></div>
+</div>
+</div>
+</section>
+
+<section class="closing"><img src="logo_Luna_Latte.svg" alt="" aria-hidden="true" data-reveal><h2 class="reveal-lines"><span class="ln"><span>Hasta la próxima</span></span><span class="ln"><span><em>mañana.</em></span></span></h2><a class="button light" data-reveal href="https://maps.app.goo.gl/LrxxtujP2Ra1JhXX7" target="_blank" rel="noopener noreferrer">Encuéntranos</a></section>
+
+</main>
+
+<footer class="site-footer">
+<div class="foot-grid">
+<div class="foot-brand"><a class="brand" href="#inicio"><img class="brand-mark" src="logo_Luna_Latte.svg" alt=""><span>LUNA <i>&</i> LATTE</span></a><p>Una mesa en Ciudad Lineal.</p><a class="follow" href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer"><span class="badge sm"><svg class="ico"><use href="#i-insta"/></svg></span>@luna_y_latte</a></div>
+<div class="foot-contact"><h4>Contacto</h4><ul><li><svg class="ico"><use href="#i-phone"/></svg><a href="tel:+34604800845">+34 604 800 845</a></li><li><svg class="ico"><use href="#i-insta"/></svg><a href="https://www.instagram.com/luna_y_latte/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><svg class="ico"><use href="#i-pin"/></svg><span>Calle Torrecilla del Puerto, 5<br>28043 Madrid</span></li></ul></div>
+</div>
+<div class="foot-bottom"><div class="legal-links"><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="aviso-legal.html">Aviso legal</a></div><small>© <span id="year">2026</span> Luna & Latte</small></div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
+
+
+
+
