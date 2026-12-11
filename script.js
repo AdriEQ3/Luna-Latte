@@ -50,8 +50,24 @@
   /* Con "reducir movimiento" la web queda estática y solo hace lo anterior */
   if (!motion) return;
 
-  /* ---------- Entrada del hero: sin pantalla de carga ---------- */
-  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('is-ready')));
+  /* ---------- Intro ---------- */
+  const loader = $('#loader');
+  let seen = false;
+  try { seen = sessionStorage.getItem('ll-intro') === '1'; } catch (e) { /* ignorar */ }
+  const ready = () => root.classList.add('is-ready');
+  if (!loader || seen) {
+    loader?.remove();
+    requestAnimationFrame(() => requestAnimationFrame(ready));
+  } else {
+    root.classList.add('is-loading');
+    setTimeout(() => {
+      loader.classList.add('is-done');
+      root.classList.remove('is-loading');
+      ready();
+      try { sessionStorage.setItem('ll-intro', '1'); } catch (e) { /* ignorar */ }
+    }, 2100);
+    setTimeout(() => loader.remove(), 3500);
+  }
 
   /* ---------- Revelados al entrar en pantalla (una sola vez) ---------- */
   const STAGGER = [0, 50, 90, 125, 155, 180, 200];
